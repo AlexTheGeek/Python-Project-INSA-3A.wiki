@@ -60,7 +60,7 @@ Pip est normalement installé, pour vérifiez sa version en tapant :
 pip --version
 ````
 
-Maintenant vous pouvez installer les dépendances. Tout d'abord cloner le répertoire Github, tapez les commandes suivantes :
+Maintenant vous pouvez installer les dépendances. Tout d'abord cloner le répertoire Github puis tapez les commandes suivantes :
 ````
 sudo apt-get install git
 sudo git clone https://github.com/AlexTheGeek/Projet-Python-INSA-3A/
