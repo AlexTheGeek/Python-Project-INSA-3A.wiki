@@ -10,7 +10,7 @@ Une fois installer vous pouvez le lancer et commencer à coder.
 
 
 ## Linux
-## 1ère méthode
+### 1ère méthode
 
 
-## 2ème méthode
+### 2ème méthode
