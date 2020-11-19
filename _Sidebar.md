@@ -1,15 +1,15 @@
 # English
-1. [Objetifs]()
-2. [Membres du groupes]()
-3. [Installation d'un IDE]()
+1. [Goals]()
+2. [Groups's Members]()
+3. [IDE's installation]()
    1. [Windows]()
    2. [Mac]()
    3. [Linux]()
-4. [Installation des dépendances]()
-   1. [Sur Windows]()
-   2. [Sur Mac]()
-   3. [Sur Linux]()
-5. [Explication du code]()
+4. [Dependancies' installation]()
+   1. [On Windows]()
+   2. [On Mac]()
+   3. [On Linux]()
+5. [Code Explanation]()
 6. [Conclusion]()
 
 
