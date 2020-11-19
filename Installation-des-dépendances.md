@@ -23,9 +23,9 @@ pip -V
 ````
 
 S'il n'est pas installé, télécharger le [fichier python get-pip.py](https://bootstrap.pypa.io/get-pip.py).
-Placez ce fichier python dans le dossier d'installation, le chemin d'accès à ce dossier ressemble à `C:\Users\XXXX\AppData\Local\Programs\Python\Python-38\`  
+Placez ce fichier python dans le dossier d'installation, le chemin d'accès à ce dossier ressemble à `C:\Users\XXX\AppData\Local\Programs\Python\Python-38\`  
 Python-38 correspond à la version de votre Python, que vous pouvez connaitre en ouvrant un cmd et tapant la commande `python --version`.  
-XXXX correspond à votre nom d'utilisateur Windows.  
+XXX correspond à votre nom d'utilisateur Windows.  
 Ensuite ouvrez un cmd, et naviguez jusqu'à ce dossier Python avec la commande `cd C:\Users\XXXX\AppData\Local\Programs\Python\Python-38\`  
 Puis ensuite exécutez le script : `python get-pip.py`  
 Et voila ! pip est maintenant installé sur votre système. Vous pouvez vérifier de nouveau avec la commande :
@@ -34,9 +34,11 @@ pip -V
 ````
 Maintenant vous pouvez installer les dépendances. Tout d'abord, téléchargez le [zip du projet](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/archive/main.zip). Dézipper-le, et ouvez un cmd et tapez les commandes suivantes :
 ```
-cd Projet-Python-INSA-3A #Par exemple, dépend de là où vous l'avez mis, ici c'est dans les Documents
+cd C:\Users\XXX\Documents\Projet-Python-INSA-3A #Par exemple, dépend de là où vous l'avez mis, ici c'est dans les Documents
 pip install -r requirements.txt
-```
+```  
+
+Maintenant toutes les dépendances nécessaires sont installées.
 
 ## Mac
 Pour installer c'est dépendance, nous allons utiliser pip un gestionnaire de paquets Python. Installez pip avec les commandes suivante : 
