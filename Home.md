@@ -15,4 +15,6 @@ Pour la documentation en Français merci de suivre ce [lien](https://github.com/
 
 ## Group's Members
 * Damien Briquet
-* Alexis Brunet
+* Alexis Brunet 
+ 
+INSA CVL - 3A MRI - TD3 - TP5
