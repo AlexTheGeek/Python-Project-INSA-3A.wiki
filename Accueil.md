@@ -12,7 +12,7 @@ For the Documentation in English please follow this [link](https://github.com/Al
 
 
 ## Objectifs
-Python est un langage de programmation très populaire dans le monde informatique pour réaliser des tâches variées tel que l'automatisation, les sites internets, l'Intelligence Artificielle (IA), etc. Notre objectif est de comprendre en détail le code donné mais aussi le simplifier, en gardant uniquement les dépendances utiles au projet, ce qui nous permettra de réaliser une documentation claire pour utiliser le script sur un ordinateur neuf. Dans un second temps, nous pourrons élargir ce code aux bases de données disponible sur le site [kaggle](https://www.kaggle.com/).
+Python est un langage de programmation très populaire dans le monde informatique pour réaliser des tâches variées tel que l'automatisation, les sites internets, l'Intelligence Artificielle (IA), etc. Notre objectif est de comprendre en détail le code donné mais aussi le simplifier, en gardant uniquement les dépendances utiles au projet. Cela nous permettra de réaliser une documentation claire pour utiliser le script sur un ordinateur neuf et par une personne pas forcément formé pour son utilisation. Dans un second temps, nous pourrons élargir ce code aux bases de données disponible sur le site [kaggle](https://www.kaggle.com/).
 
 ## Membres du groupe
 * Damien Briquet
