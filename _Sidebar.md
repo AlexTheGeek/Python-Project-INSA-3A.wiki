@@ -1,4 +1,4 @@
-# Français
+# English
 1. [Objetifs]()
 2. [Membres du groupes]()
 3. [Installation d'un IDE]()
@@ -13,7 +13,7 @@
 6. [Conclusion]()
 
 
-# English
+# Français
 1. [Objetifs]()
 2. [Membres du groupes]()
 3. [Installation d'un IDE]()
