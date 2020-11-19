@@ -12,19 +12,39 @@ Vous avez besoin des dépendances suivantes :
 3. [Installation sur Linux](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
 
 ## Windows
-Nous allons commencer par installer numpy 
+Vous pouvez installer les dépendances soit avec Anaconda (méthode 1), soit avec pip (méthode 2).  
+### Méthode 1 : Anaconda
 
 
+### Méthode 2 : pip
+Vérifiez que pip est installé avec la commande :
+````
+pip -V
+````
 
-
+S'il n'est pas installé, télécharger le [fichier python get-pip.py](https://bootstrap.pypa.io/get-pip.py).
+Placez ce fichier python dans le dossier d'installation, le chemin d'accès à ce dossier ressemble à `C:\Users\XXXX\AppData\Local\Programs\Python\Python-38\`  
+Python-38 correspond à la version de votre Python, que vous pouvez connaitre en ouvrant un cmd et tapant la commande `python --version`.  
+XXXX correspond à votre nom d'utilisateur Windows.  
+Ensuite ouvrez un cmd, et naviguez jusqu'à ce dossier Python avec la commande `cd C:\Users\XXXX\AppData\Local\Programs\Python\Python-38\`  
+Puis ensuite exécutez le script : `python get-pip.py`  
+Et voila ! pip est maintenant installé sur votre système. Vous pouvez vérifier de nouveau avec la commande :
+````
+pip -V
+````
+Maintenant vous pouvez installer les dépendances. Tout d'abord, téléchargez le [zip du projet](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/archive/main.zip). Dézipper-le, et ouvez un cmd et tapez les commandes suivantes :
+```
+cd Projet-Python-INSA-3A #Par exemple, dépend de là où vous l'avez mis, ici c'est dans les Documents
+pip install -r requirements.txt
+```
 
 ## Mac
-Pour installer c'est dépendance, nous allons utiliser pipn un gestionnaire de paquets Python. Installez pip avec les commandes suivante : 
+Pour installer c'est dépendance, nous allons utiliser pip un gestionnaire de paquets Python. Installez pip avec les commandes suivante : 
 ````
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python3 get-pip.py
 `````
-Pip est normalement installé, pour vérifiez sa version en tapant :
+pip est normalement installé, pour vérifiez, tapez :
 ````
 pip --version
 ````
@@ -34,7 +54,7 @@ Maintenant vous pouvez installer les dépendances. Tout d'abord cloner le réper
 brew install git
 sudo git clone https://github.com/AlexTheGeek/Projet-Python-INSA-3A/
 cd Projet-Python-INSA-3A
-pip install -r requirements_mac-linux.txt
+pip install -r requirements.txt
 ````
 
 Sans Homebrew, télécharger le [zip du projet](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/archive/main.zip). Dézipper-le, et ouvez un Terminal et tapez les commandes suivantes :
@@ -46,14 +66,7 @@ pip install -r requirements_mac-linux.txt
 Maintenant toutes les dépendances nécessaires sont installées.
 
 ## Linux
-Dans ce projet vous avez besoin des dépendances suivantes : 
-- numpy
-- pandas
-- seaborn
-- statsmodels
-- mlxtend
-
-Pour les installer, il faut que pip soit installer sur votre système :
+Pour installer les dépendances, il faut que pip soit installer sur votre système :
 ````
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python3 get-pip.py
@@ -68,7 +81,7 @@ Maintenant vous pouvez installer les dépendances. Tout d'abord cloner le réper
 sudo apt-get install git
 sudo git clone https://github.com/AlexTheGeek/Projet-Python-INSA-3A/
 cd Projet-Python-INSA-3A
-pip install -r requirements_mac-linux.txt
+pip install -r requirements.txt
 ````
 
 Maintenant toutes les dépendances nécessaires sont installées.
