@@ -15,5 +15,6 @@ For the Documentation in English please follow this [link](https://github.com/Al
 
 ## Membres du groupe
 * Damien Briquet
-* Alexis Brunet  
+* Alexis Brunet 
+ 
 INSA CVL - 3A MRI - TD3 - TP5
