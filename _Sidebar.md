@@ -8,8 +8,8 @@
 
 
 # [Français](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil)
-1. [Objetifs]()
-2. [Membres du groupes]()
+1. [Objetifs](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil#objectifs)
+2. [Membres du groupes](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil#membres-du-groupes)
 3. [Installation d'un IDE](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-d'un-IDE)
 4. [Installation des dépendances](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances)
 5. [Explication du code]()
