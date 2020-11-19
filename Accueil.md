@@ -16,5 +16,3 @@ Python est un langage de programmation très populaire dans le monde informatiqu
 ## Membres du groupe
 * Damien Briquet
 * Alexis Brunet 
- 
-INSA CVL - 3A MRI - TD3 - TP5
