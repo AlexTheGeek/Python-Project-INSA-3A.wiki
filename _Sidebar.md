@@ -3,7 +3,7 @@
 2. [Group Members]()
 3. [Python installation]()
 4. [IDE's installation]()
-5. [Dependancies installation]()
+5. [Dependancies' installation]()
 6. [Code Explanation]()
 7. [Conclusion]()
 
