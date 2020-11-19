@@ -1,4 +1,4 @@
-# English
+# [English](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki)
 1. [Goals]()
 2. [Groups's Members]()
 3. [IDE's installation]()
@@ -13,7 +13,7 @@
 6. [Conclusion]()
 
 
-# Français
+# [Français](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil)
 1. [Objetifs]()
 2. [Membres du groupes]()
 3. [Installation d'un IDE]()
