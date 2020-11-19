@@ -1,7 +1,7 @@
-# Bienvenue sur le Wiki du Projet Python de 3A MRI de l'INSA CVL
+# Welcome to the INSA CVL 3A MRI Python Project Wiki
 Pour la documentation en Français merci de suivre ce [lien]()
 
-## Sommaire
+## Table of contents
 1. [Objetifs]()
 2. [Membres du groupes]()
 3. [Installation d'un IDE]()
@@ -16,9 +16,9 @@ Pour la documentation en Français merci de suivre ce [lien]()
 6. [Conclusion]()
 
 
-## Objectifs
+## Goals
 
 
-## Membres du groupe
+## Group's Members
 * Damien Briquet
 * Alexis Brunet
