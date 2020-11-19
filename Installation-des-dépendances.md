@@ -14,7 +14,7 @@ Vous avez besoin des dépendances suivantes :
 ## Windows
 Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-1--anaconda), soit avec [pip (méthode 2)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-2--pip).  
 ### Méthode 1 : Anaconda
-
+WORK IN PROGRESS
 
 ### Méthode 2 : pip
 Vérifiez que pip est installé avec la commande :
