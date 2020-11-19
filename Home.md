@@ -3,7 +3,7 @@ Pour la documentation en Français merci de suivre ce [lien](https://github.com/
 
 ## Table of contents
 1. [Goals]()
-2. [Groups Members]()
+2. [Group Members]()
 3. [IDE's installation]()
 4. [Dependancies' installation]()
 5. [Code Explanation]()
