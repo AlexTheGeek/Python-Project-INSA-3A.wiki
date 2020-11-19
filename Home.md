@@ -7,7 +7,7 @@ Pour la documentation en Français merci de suivre ce [lien]()
 3. [Installation d'un IDE]()
    1. [Windows]()
    2. [Mac]()
-   3. Linux
+   3. [Linux]()
 4. [Installation des dépendances]()
    1. [Sur Windows]()
    2. [Sur Mac]()
