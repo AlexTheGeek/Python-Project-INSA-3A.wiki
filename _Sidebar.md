@@ -13,4 +13,4 @@
 3. [Installation d'un IDE](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-d'un-IDE)
 4. [Installation des dépendances](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances)
 5. [Explication du code]()
-6. [Conclusion]()
+6. [Conclusion](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Conclusion-(Fran%C3%A7ais))
