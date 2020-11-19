@@ -1,4 +1,4 @@
-Ce projet fonctionne sur un environnement Python.
+Ce projet fonctionne sur un environnement Python, et de préférence sur la version Python 3.8.0 (version vérifiée pour ce projet).
 
 # Windows
 Télécharger le fichier exe sur le [site officiel Python](https://www.python.org/ftp/python/3.8.0/python-3.8.0-amd64.exe) de la version Python 3.8.0.  
