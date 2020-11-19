@@ -7,6 +7,9 @@ Vous avez besoin des dépendances suivantes :
 - statsmodels
 - mlxtend
 
+1. [Installation sur Windows](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
+2. [Installation sur Mac](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
+3. [Installation sur Linux](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
 
 ## Windows
 Nous allons commencer par installer numpy 
