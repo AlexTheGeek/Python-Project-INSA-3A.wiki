@@ -12,7 +12,7 @@ Vous avez besoin des dépendances suivantes :
 3. [Installation sur Linux](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
 
 ## Windows
-Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](), soit avec [pip (méthode 2)]().  
+Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-1--anaconda), soit avec [pip (méthode 2)]().  
 ### Méthode 1 : Anaconda
 
 
