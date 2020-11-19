@@ -13,7 +13,7 @@ Pour la documentation en Français merci de suivre ce [lien](https://github.com/
 ## Goals
 
 
-## Group's Members
+## Group Members
 * Damien Briquet
 * Alexis Brunet 
  
