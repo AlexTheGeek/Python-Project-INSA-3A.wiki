@@ -8,8 +8,8 @@ Vous avez besoin des dépendances suivantes :
 - mlxtend
 
 1. [Installation sur Windows](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
-2. [Installation sur Mac](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
-3. [Installation sur Linux](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
+2. [Installation sur Mac](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#mac)
+3. [Installation sur Linux](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#linux)
 
 ## Windows
 Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-1--anaconda), soit avec [pip (méthode 2)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-2--pip).  
