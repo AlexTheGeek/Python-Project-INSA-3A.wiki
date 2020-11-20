@@ -69,6 +69,7 @@ Maintenant toutes les dépendances nécessaires sont installées.
 
 ## Linux
 Pour installer les dépendances, il faut que pip soit installer sur votre système :
+Sur Ubuntu, vous pouvez taper la commande suivante, pour installer pip : `sudo apt-get install python3-pip`. Dans la suite nous utilisons la commande `pip` mais en passant par le gestionnaire de paquet apt, il faut taper la commande `pip3`.
 ````
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python3 get-pip.py
