@@ -12,7 +12,7 @@ python --version #Vous devez obtenir le résultat suivant Python 3.8.0
 ```
 
 # Mac 
-Deux méthodes s'offre à vous, soit passant par le [site officiel (méthode simple)](), soit en [ligne de commande avec Homebrew]().
+Deux méthodes s'offrent à vous, soit passant par le [site officiel (méthode simple)](), soit en [ligne de commande avec Homebrew]().
 ## 1ère méthode : Site Officiel
 Télécharger le package sur le [site officiel Python](https://www.python.org/ftp/python/3.8.0/python-3.8.0-macosx10.9.pkg) de la version Python 3.8.0.
 Exécuter le fichier `.pkg`et suivez les différentes étapes sur l'écran.
