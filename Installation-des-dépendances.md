@@ -14,7 +14,16 @@ Vous avez besoin des dépendances suivantes :
 ## Windows
 Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-1--anaconda), soit avec [pip (méthode 2)](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#m%C3%A9thode-2--pip).  
 ### Méthode 1 : Anaconda
-WORK IN PROGRESS
+Cette méthode est plus simple, car vous aller installer Anaconda qui installera une partie des autres dépendances (Numpy, Pandas) nécessaires au projet.  
+Télécharger la dernier version de Anaconda pour Windows sur le [site](https://www.anaconda.com/products/individual).  
+Exécuter le fichier .exe, suivez les instructions qui apparaissent à l'écran jusqu'à terminer l'installation.  
+Ensuite nous allons installer la dernière dépendance nécessaire mlxtend, donc ouvrer une invite de commande (cmd), et tapez la commande suivante : 
+````
+conda install mlxtend --channel conda-forge
+````
+  
+Maintenant toutes les dépendances nécessaires sont installées.
+
 
 ### Méthode 2 : pip
 Vérifiez que pip est installé avec la commande :
