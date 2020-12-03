@@ -17,7 +17,7 @@ Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https:/
 Cette méthode est plus simple, car vous aller installer Anaconda qui installera une partie des autres dépendances (Numpy, Pandas) nécessaires au projet.  
 Télécharger la dernier version de Anaconda pour Windows sur le [site](https://www.anaconda.com/products/individual).  
 Exécuter le fichier .exe, suivez les instructions qui apparaissent à l'écran jusqu'à terminer l'installation.  
-Ensuite nous allons installer la dernière dépendance nécessaire mlxtend, donc ouvrer un Terminal d'Anaconda, et tapez la commande suivante : 
+Ensuite nous allons installer la dernière dépendance nécessaire mlxtend, donc ouvrir un Terminal d'Anaconda par l'outil de recherche Windows en tapant "Anaconda Powershell Prompt", et copiez la commande suivante : 
 ````
 conda install mlxtend --channel conda-forge
 ````
