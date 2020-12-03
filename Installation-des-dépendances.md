@@ -5,7 +5,7 @@ Vous avez besoin des dépendances suivantes :
 - **pandas** nous permet la manipulation et l'analyse de données numériques et de séries temporelles.
 - **seaborn** nous sert d'interface permettant d'afficher les résultats sous forme de graphiques statistiques.
 - **statsmodels** regroupe les modèles mathématiques statistiques existants afin de faire des prévisions.
--** mlxtend** est un module de machine learning analysant les données pour pouvoir ensuite se développer et affiner les prévisions. 
+- **mlxtend** est un module de machine learning analysant les données pour pouvoir ensuite se développer et affiner les prévisions. 
 
 1. [Installation sur Windows](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
 2. [Installation sur Mac](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#mac)
