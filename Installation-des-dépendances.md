@@ -1,11 +1,11 @@
 Pour le bon fonctionnement du projet, vous avez besoin d'installer plusieurs dépendances.
   
 Vous avez besoin des dépendances suivantes : 
-- numpy qui sert à créer et manipuler des tableaux multidimensionnels et permet l'utilisation de fonctions mathématiques dans ces tableaux. 
-- pandas manipulation et analyse de données numériques et de séries temporelles
-- seaborn interface qui nous permet d'afficher les résultats sous forme de graphiques statistiques
-- statsmodels regroupe les modèles statistiques existants nous permettant de faire nos tests
-- mlxtend module de machin learning analysant les données pour créer des modèles
+- numpy : cette bibliothèque sert à créer et manipuler des tableaux multidimensionnels et permet l'utilisation de fonctions mathématiques dans les dits tableaux. 
+- pandas nous permet la manipulation et l'analyse de données numériques et de séries temporelles.
+- seaborn nous sert d'interface permettant d'afficher les résultats sous forme de graphiques statistiques.
+- statsmodels regroupe les modèles mathématiques statistiques existants afin de faire des prévisions.
+- mlxtend module de machine learning analysant les données pour pouvoir ensuite se développer et affiner les prévisions. 
 
 1. [Installation sur Windows](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#windows)
 2. [Installation sur Mac](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances#mac)
