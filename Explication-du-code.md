@@ -1,14 +1,14 @@
 Dans cette partie nous allons expliquer les différentes actions faites par le programmes, par des blocs de lignes de code. Pour présenterons ainsi une sortie possible grâce à ces lignes.
 
 ## Bloc 1
-````
+```python
 dataset1 = pd.read_csv('weather.csv')
 dataset1.sample()
 dataset=dataset1.sample(1000)
 print(dataset.shape)
 print(dataset.describe())
 print(dataset.info())
-````
+```
 
 
 ## Bloc 2
