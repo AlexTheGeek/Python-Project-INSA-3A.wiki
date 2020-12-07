@@ -66,7 +66,7 @@ brew install git
 sudo git clone https://github.com/AlexTheGeek/Projet-Python-INSA-3A/
 cd Projet-Python-INSA-3A
 pip install -r requirements.txt
-```shell
+```
 
 Sans Homebrew, télécharger le [zip du projet](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/archive/main.zip). Dézipper-le, et ouvez un Terminal et tapez les commandes suivantes :
 ```shell
@@ -86,7 +86,7 @@ python3 get-pip.py
 Pip est normalement installé, pour vérifiez sa version en tapant :
 ```shell
 pip --version
-```shell
+```
 
 Maintenant vous pouvez installer les dépendances. Tout d'abord cloner le répertoire Github puis tapez les commandes suivantes :
 ```shell
@@ -94,6 +94,6 @@ sudo apt-get install git
 sudo git clone https://github.com/AlexTheGeek/Projet-Python-INSA-3A/
 cd Projet-Python-INSA-3A
 pip install -r requirements.txt
-```shell
+```
 
 Maintenant toutes les dépendances nécessaires sont installées.
