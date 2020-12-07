@@ -6,6 +6,7 @@
 5. [Dependancies' installation]()
 6. [Code Explanation]()
 7. [Conclusion]()
+8. [Sources]()
 
 
 # [Français](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil)
@@ -16,3 +17,4 @@
 5. [Installation des dépendances](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Installation-des-d%C3%A9pendances)
 6. [Explication du code](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Explication-du-code)
 7. [Conclusion](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Conclusion-(Fran%C3%A7ais))
+8. [Sources](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Sources-(Fran%C3%A7ais))
