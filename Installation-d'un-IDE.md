@@ -10,11 +10,12 @@ Suivez les instructions à l'écran pour l'installer.
 Une fois installer vous pouvez le lancer et commencer à coder.
 
 ## Linux
-### Toutes distributions
-
-
-### Ubuntu
-
+### Ubuntu, Debian
+Téléchagez le fichier .deb disponible sur la page de [Visual Studio Code](https://code.visualstudio.com/).  
+Ensuite, ouvrez un terminal, naviguez jusqu'au dossier om le fichier deb a était téléchargé (avec la commande `cd`) et tapez la commande suivante :  
+```shell
+sudo dpkg -i nom_du_paquet_deb.deb #Remplacer nom_du_paquet_deb.deb par votre nom de paquet
+```
 
 
 # Spyder IDE Python (Windows - Mac)
