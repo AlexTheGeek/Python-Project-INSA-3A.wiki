@@ -1,5 +1,5 @@
 # Welcome to the INSA CVL 3A MRI Python Project Wiki
-Pour la documentation en Français merci de suivre ce [lien](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil)
+Pour la documentation en Français merci de suivre ce [lien](https://github.com/AlexTheGeek/Projet-Python-INSA-3A/wiki/Accueil).
 
 ## Table of contents
 1. [Goals]()
