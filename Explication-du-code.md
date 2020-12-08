@@ -3,7 +3,7 @@ Tout d'abord notre programme est composé de deux scripts Python :
     - main.py : contenant le corps du programme (script python à exécuter pour lancer le programme)  
     - function.py : contenant la fonction utilisé dans main.py  
 
-## Bloc 1 : initialisation d'un DataFram à partir un fichier csv
+## Bloc 1 : initialisation d'un DataFrame à partir un fichier csv
 Récupération des données séparées par des virgules à partir d'un fichier csv pour générer un échantillon de manière aléatoire, et ainsi afficher des informations sur cet DatamFrame (dimension, statistique, utilisatioon mémoire, valeurs non nulle, colonnes, index dtype, ...).    
 ```python
 dataset1 = pd.read_csv('weather.csv')   #Lecture d'un fichier (csv) de valeurs separées par des virgules dans un DataFrame
