@@ -1,5 +1,3 @@
-# Explication du Code  
-  
 Dans cette partie nous allons expliquer les différentes actions faites par le programmes, par des blocs de lignes de code. Pour présenterons ainsi une sortie possible grâce à ces lignes.
 Tout d'abord notre programme est composé de deux scripts Python :  
     - main.py : contenant le corps du programme (script python à exécuter pour lancer le programme)  
