@@ -17,10 +17,19 @@ Vous pouvez installer les dépendances soit avec [Anaconda (méthode 1)](https:/
 Cette méthode est plus simple, car vous aller installer Anaconda qui installera une partie des autres dépendances (Numpy, Pandas) nécessaires au projet.  
 Télécharger la dernier version de Anaconda pour Windows sur le [site](https://www.anaconda.com/products/individual).  
 Exécuter le fichier .exe, suivez les instructions qui apparaissent à l'écran jusqu'à terminer l'installation.  
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_1.png)    
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_2.png)  
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_3.png)  
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_4.png)  
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_5.png)  
+![Anaconda](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_6.png)  
 Ensuite nous allons installer la dernière dépendance nécessaire mlxtend, donc ouvrir un Terminal d'Anaconda par l'outil de recherche Windows en tapant "Anaconda Powershell Prompt", et copiez la commande suivante : 
 ```shell
 conda install mlxtend --channel conda-forge
 ```
+![Anaconda mlxtend](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_7.png)  
+![Anaconda mlxtend](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_8.png)  
+![Anaconda mlxtend](https://raw.githubusercontent.com/AlexTheGeek/Python-Project-INSA-3A/doc/Anaconda_Windows/A_9.png)   
   
 Maintenant toutes les dépendances nécessaires sont installées.
 
